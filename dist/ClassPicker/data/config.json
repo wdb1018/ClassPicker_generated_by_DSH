@@ -1,0 +1,202 @@
+{
+  "history": [
+    {
+      "detail": "号码 45 · 09 · 63",
+      "mode": 1,
+      "names": [
+        "罗一诺",
+        "陆时屿",
+        "方语迟"
+      ],
+      "round": 1,
+      "time": 1795846835
+    },
+    {
+      "detail": "号码 21 · 30 · 03",
+      "mode": 1,
+      "names": [
+        "陈子墨",
+        "宋知遇",
+        "苏念安"
+      ],
+      "round": 1,
+      "time": 1795846836
+    },
+    {
+      "detail": "号码 66 · 88",
+      "mode": 1,
+      "names": [
+        "邵云舟",
+        "许星辞"
+      ],
+      "round": 1,
+      "time": 1795846836
+    },
+    {
+      "detail": "号码 03 · 80 · 40",
+      "mode": 1,
+      "names": [
+        "周亦辰",
+        "宋知遇",
+        "方语迟"
+      ],
+      "round": 2,
+      "time": 1795846837
+    }
+  ],
+  "nextPersonId": 25,
+  "roster": [
+    {
+      "enabled": true,
+      "id": 1,
+      "name": "陈子墨"
+    },
+    {
+      "enabled": true,
+      "id": 2,
+      "name": "林清越"
+    },
+    {
+      "enabled": true,
+      "id": 3,
+      "name": "沈知夏"
+    },
+    {
+      "enabled": true,
+      "id": 4,
+      "name": "周亦辰"
+    },
+    {
+      "enabled": true,
+      "id": 5,
+      "name": "苏念安"
+    },
+    {
+      "enabled": true,
+      "id": 6,
+      "name": "许星辞"
+    },
+    {
+      "enabled": true,
+      "id": 7,
+      "name": "顾言川"
+    },
+    {
+      "enabled": true,
+      "id": 8,
+      "name": "江晚晴"
+    },
+    {
+      "enabled": true,
+      "id": 9,
+      "name": "温以宁"
+    },
+    {
+      "enabled": true,
+      "id": 10,
+      "name": "陆时屿"
+    },
+    {
+      "enabled": true,
+      "id": 11,
+      "name": "唐予安"
+    },
+    {
+      "enabled": true,
+      "id": 12,
+      "name": "叶南乔"
+    },
+    {
+      "enabled": true,
+      "id": 13,
+      "name": "宋知遇"
+    },
+    {
+      "enabled": true,
+      "id": 14,
+      "name": "程稚初"
+    },
+    {
+      "enabled": true,
+      "id": 15,
+      "name": "韩明轩"
+    },
+    {
+      "enabled": true,
+      "id": 16,
+      "name": "白若溪"
+    },
+    {
+      "enabled": true,
+      "id": 17,
+      "name": "邵云舟"
+    },
+    {
+      "enabled": true,
+      "id": 18,
+      "name": "夏栀"
+    },
+    {
+      "enabled": true,
+      "id": 19,
+      "name": "秦昭"
+    },
+    {
+      "enabled": true,
+      "id": 20,
+      "name": "何与时"
+    },
+    {
+      "enabled": true,
+      "id": 21,
+      "name": "方语迟"
+    },
+    {
+      "enabled": true,
+      "id": 22,
+      "name": "罗一诺"
+    },
+    {
+      "enabled": true,
+      "id": 23,
+      "name": "高远"
+    },
+    {
+      "enabled": true,
+      "id": 24,
+      "name": "谢知微"
+    }
+  ],
+  "round": {
+    "number": 2,
+    "picked": [
+      4,
+      13,
+      21
+    ],
+    "startedAt": 1795846837
+  },
+  "settings": {
+    "accent": 0,
+    "allowRepeat": false,
+    "customFormula": "frac(abs(sin(seed * 0.017 + i * 12.9898) * 43758.5453))",
+    "customWallpaper": "",
+    "drawCount": 3,
+    "formulaPreset": 0,
+    "maxPicksPerRound": 8,
+    "mode": 2,
+    "page": 1,
+    "panelOpacity": 94,
+    "randomFactor": 2026,
+    "roundLimitEnabled": true,
+    "settingsTab": 4,
+    "simpleSpeed": 1,
+    "theme": 0,
+    "wallpaper": 0,
+    "wallpaperOpacity": 100,
+    "windowH": 900,
+    "windowPreset": 0,
+    "windowW": 1600
+  },
+  "version": 1
+}
